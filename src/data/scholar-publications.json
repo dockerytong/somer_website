@@ -2,36 +2,6 @@
   "byPerson": {
     "songlin-wu": [
       {
-        "title": "Transforming iron ore tailings into technosols: Highly biodegradable plant mulch accelerates mineral weathering and organo-mineral association",
-        "authors": "Lachlan M. Robertson, Songlin Wu, Fang You, Narottam Saha, Gordon Southam, Ting-Shan Chan, Longbin Huang",
-        "journal": "Applied Soil Ecology 222, 107012",
-        "year": 2026
-      },
-      {
-        "title": "Low-molecular-weight organic acids constraints on the divergent weathering and lead mobilization of sulfidic minerals",
-        "authors": "Tingrui Zhang, Shuang Yang, Jiaojiao Lu, Yiwen Cao, Yuanfang Huang, Songlin Wu, Yunjia Liu",
-        "journal": "Environmental Pollution 399, 128151",
-        "year": 2026
-      },
-      {
-        "title": "Convergent Biogenic Magnetite Formation from Diverse Iron (Oxyhydr)oxide Precursors Drives Cr(VI) Reduction via an Environmental Battery Mechanism",
-        "authors": "Nan Chen, Yuan Yuan, Yongheng Zhan, Wengeng Cao, Ning An, Qi Xiao, Chuanping Feng, Tong Liu, Songlin Wu, Huaming Guo",
-        "journal": "Environmental Science & Technology",
-        "year": 2026
-      },
-      {
-        "title": "Mineral constraints on element-selective sequestration of copper and arsenic during sulfide bioweathering",
-        "authors": "Tingrui Zhang, Jingyu Zhu, Yirui Shi, Taotao Ma, Lihu Liu, Songlin Wu, Yunjia Liu",
-        "journal": "Chemical Engineering Journal 541, 177859",
-        "year": 2026
-      },
-      {
-        "title": "Land-use history drives functional divergence of native arbuscular mycorrhizal fungal communities in promoting maize growth in saline soils",
-        "authors": "Tianyi Niu, Youran Ma, Xuemin Jing, Haiyan Feng, Wei Fu, Zhipeng Hao, Xin Zhang, Songlin Wu, Baodong Chen",
-        "journal": "Applied Soil Ecology 225, 107262",
-        "year": 2026
-      },
-      {
         "title": "To protect landscapes, why can't suitable mine wastes be converted into constructed technosols?",
         "authors": "Songlin Wu, Tong Liu, Tim T. Werner, Feng Zhu, Haidong Li, Baodong Chen, Shengguo Xue",
         "journal": "Journal of Environmental Sciences, 105867",
@@ -42,7 +12,8 @@
         "title": "Linking Protist-Bacteria Trophic Interactions to Organic Matter Chemodiversity: Insights from a Coal Mine Ecological Restoration Chronosequence",
         "authors": "Zhaoyang Zeng, Songlin Wu, Hui Wu, Wei Fu, Yuqi Wu, Dong Cao, Yajun Hu, Yan Yu, Jintian Li, Paul Nevill, Viet-Cuong Han, Laiye Qu, Baodong Chen",
         "journal": "Environmental Science & Technology 60(44), 31583-31597",
-        "year": 2026
+        "year": 2026,
+        "doi": "10.1021/acs.est.6c07966"
       },
       {
         "title": "In operando electrochemical stimulation of pyrite autotrophic denitrification",
@@ -82,11 +53,11 @@
         "doi": "10.15898/j.ykcs.202603120064"
       },
       {
-        "title": "Mineral phase transformation drives molecular fractionation of dissolved organic matter during organic acid-driven weathering of bauxite residue",
-        "authors": "Chenglong Lu, Songlin Wu, Fang You, Dingyi Yu, Jitraporn Vongsvivut, Annaleise Klein, Lars Thomsen, David Parry, Ting-Shan Chan, Longbin Huang",
-        "journal": "Chemical Geology 719, 123527",
+        "title": "Physicochemical and mineralogical constraints on the ecological rehabilitation of coal mine waste",
+        "authors": "Hui Wu, Songlin Wu, Chenxing Wang, Yige Zhang, Suixiaochen Chen, Wei Fu, Ting-Shan Chan, Duminda Vidana Gamage, Baodong Chen",
+        "journal": "Plant and Soil 519(1), 595-613",
         "year": 2026,
-        "doi": "10.1016/j.chemgeo.2026.123527"
+        "doi": "10.1007/s11104-025-08138-3"
       },
       {
         "title": "Multifunctional composite microbial inoculants in sustainable agriculture: Design, carriers and field application",
@@ -96,20 +67,6 @@
         "doi": "10.1007/s42832-026-0421-8"
       },
       {
-        "title": "Decade-Long Soil Cover Promotes Mineral Weathering and Organic Matter Accrual in Fe Ore Tailings But Deteriorates Topsoil",
-        "authors": "Hui Wu, Wei Fu, Zijie Yang, Chenglong Lu, Suixiaochen Chen, Yuqi Wu, Yunjia Liu, Meie Wang, Cheng-Wei Kao, Ting-Shan Chan, Baodong Chen, Songlin Wu",
-        "journal": "ACS Earth and Space Chemistry, acsearthspacechem.6c00034",
-        "year": 2026,
-        "doi": "10.1021/acsearthspacechem.6c00034"
-      },
-      {
-        "title": "Physicochemical and mineralogical constraints on the ecological rehabilitation of coal mine waste",
-        "authors": "Hui Wu, Songlin Wu, Chenxing Wang, Yige Zhang, Suixiaochen Chen, Wei Fu, Ting-Shan Chan, Duminda Vidana Gamage, Baodong Chen",
-        "journal": "Plant and Soil 519(1), 595-613",
-        "year": 2026,
-        "doi": "10.1007/s11104-025-08138-3"
-      },
-      {
         "title": "Microbial Processing and Mineral Stabilization of Organic Matter in Iron Ore Tailings: A Four-Year Microcosm Study via Isotopic Labeling and Submicron-Scale Analysis",
         "authors": "Songlin Wu, Zhen Li, Fang You, Wei Fu, Qi Feng, Guanghui Yu, Cheng-Wei Kao, Ting-Shan Chan, Baodong Chen, Gordon Southam, Longbin Huang",
         "journal": "Environmental Science & Technology 60(5), 4099-4111",
@@ -117,11 +74,18 @@
         "doi": "10.1021/acs.est.5c08638"
       },
       {
-        "title": "Harnessing arbuscular mycorrhizal fungal communities for ecological restoration: a conceptual framework",
-        "authors": "Wei Fu, Tianyi Niu, Songlin Wu, Zhipeng Hao, Matthias C. Rillig, Baodong Chen",
-        "journal": "Soil Biology and Biochemistry 209, 109902",
-        "year": 2025,
-        "doi": "10.1016/j.soilbio.2025.109902"
+        "title": "Decade-Long Soil Cover Promotes Mineral Weathering and Organic Matter Accrual in Fe Ore Tailings But Deteriorates Topsoil",
+        "authors": "Hui Wu, Wei Fu, Zijie Yang, Chenglong Lu, Suixiaochen Chen, Yuqi Wu, Yunjia Liu, Meie Wang, Cheng-Wei Kao, Ting-Shan Chan, Baodong Chen, Songlin Wu",
+        "journal": "ACS Earth and Space Chemistry, acsearthspacechem.6c00034",
+        "year": 2026,
+        "doi": "10.1021/acsearthspacechem.6c00034"
+      },
+      {
+        "title": "Mineral phase transformation drives molecular fractionation of dissolved organic matter during organic acid-driven weathering of bauxite residue",
+        "authors": "Chenglong Lu, Songlin Wu, Fang You, Dingyi Yu, Jitraporn Vongsvivut, Annaleise Klein, Lars Thomsen, David Parry, Ting-Shan Chan, Longbin Huang",
+        "journal": "Chemical Geology 719, 123527",
+        "year": 2026,
+        "doi": "10.1016/j.chemgeo.2026.123527"
       },
       {
         "title": "Pioneer plant facilitates microbial community assembly by improving physicochemical and mineralogical properties of iron ore tailings",
@@ -129,6 +93,43 @@
         "journal": "Journal of Environmental Sciences 165, 744-755",
         "year": 2026,
         "doi": "10.1016/j.jes.2025.09.003"
+      },
+      {
+        "title": "Land-use history drives functional divergence of native arbuscular mycorrhizal fungal communities in promoting maize growth in saline soils",
+        "authors": "Tianyi Niu, Youran Ma, Xuemin Jing, Haiyan Feng, Wei Fu, Zhipeng Hao, Xin Zhang, Songlin Wu, Baodong Chen",
+        "journal": "Applied Soil Ecology 225, 107262",
+        "year": 2026
+      },
+      {
+        "title": "Mineral constraints on element-selective sequestration of copper and arsenic during sulfide bioweathering",
+        "authors": "Tingrui Zhang, Jingyu Zhu, Yirui Shi, Taotao Ma, Lihu Liu, Songlin Wu, Yunjia Liu",
+        "journal": "Chemical Engineering Journal 541, 177859",
+        "year": 2026
+      },
+      {
+        "title": "Convergent Biogenic Magnetite Formation from Diverse Iron (Oxyhydr)oxide Precursors Drives Cr(VI) Reduction via an Environmental Battery Mechanism",
+        "authors": "Nan Chen, Yuan Yuan, Yongheng Zhan, Wengeng Cao, Ning An, Qi Xiao, Chuanping Feng, Tong Liu, Songlin Wu, Huaming Guo",
+        "journal": "Environmental Science & Technology",
+        "year": 2026
+      },
+      {
+        "title": "Low-molecular-weight organic acids constraints on the divergent weathering and lead mobilization of sulfidic minerals",
+        "authors": "Tingrui Zhang, Shuang Yang, Jiaojiao Lu, Yiwen Cao, Yuanfang Huang, Songlin Wu, Yunjia Liu",
+        "journal": "Environmental Pollution 399, 128151",
+        "year": 2026
+      },
+      {
+        "title": "Transforming iron ore tailings into technosols: Highly biodegradable plant mulch accelerates mineral weathering and organo-mineral association",
+        "authors": "Lachlan M. Robertson, Songlin Wu, Fang You, Narottam Saha, Gordon Southam, Ting-Shan Chan, Longbin Huang",
+        "journal": "Applied Soil Ecology 222, 107012",
+        "year": 2026
+      },
+      {
+        "title": "Harnessing arbuscular mycorrhizal fungal communities for ecological restoration: a conceptual framework",
+        "authors": "Wei Fu, Tianyi Niu, Songlin Wu, Zhipeng Hao, Matthias C. Rillig, Baodong Chen",
+        "journal": "Soil Biology and Biochemistry 209, 109902",
+        "year": 2025,
+        "doi": "10.1016/j.soilbio.2025.109902"
       },
       {
         "title": "Overlooking dynamics and multi-functionality of reactive minerals in soil organic carbon stabilization",
@@ -182,13 +183,6 @@
         "doi": "10.1016/j.seh.2024.100115"
       },
       {
-        "title": "Soil organic matter dynamics mediated by arbuscular mycorrhizal fungi – an updated conceptual framework",
-        "authors": "Songlin Wu, Wei Fu, Matthias C. Rillig, Baodong Chen, Yong‐Guan Zhu, Longbin Huang",
-        "journal": "New Phytologist 242(4), 1417-1425",
-        "year": 2023,
-        "doi": "10.1111/nph.19178"
-      },
-      {
         "title": "Ecological rehabilitation of mine tailings",
         "authors": "Songlin Wu, Fayuan Wang, Michael Komárek, Longbin Huang",
         "journal": "Plant and Soil 497(1-2), 1-5",
@@ -196,11 +190,11 @@
         "doi": "10.1007/s11104-024-06532-x"
       },
       {
-        "title": "Natural nodulation and nitrogen fixation of Acacia Auriculiformis grown in technosol eco-engineered from Fe ore tailings",
-        "authors": "Zhen Li, Songlin Wu, Yunjia Liu, Fang You, Merinda Hall, Longbin Huang",
-        "journal": "Plant and Soil 497(1-2), 25-41",
-        "year": 2023,
-        "doi": "10.1007/s11104-023-06342-7"
+        "title": "Arbuscular mycorrhizal fungi regulate plant mineral nutrient uptake and partitioning in iron ore tailings undergoing eco-engineered pedogenesis",
+        "authors": "Zhen LI, Songlin WU, Yunjia LIU, Qing YI, Merinda HALL, Narottam SAHA, Junjian WANG, Yuanfang HUANG, Longbin HUANG",
+        "journal": "Pedosphere 34(2), 385-398",
+        "year": 2024,
+        "doi": "10.1016/j.pedsph.2023.04.004"
       },
       {
         "title": "Arbuscular mycorrhizal fungi regulate plant mineral nutrient uptake and partitioning in iron ore tailings undergoing eco-engineered pedogenesis",
@@ -208,6 +202,20 @@
         "journal": "Pedosphere 34(2), 385-398",
         "year": 2024,
         "doi": "10.1016/j.pedsph.2023.04.004"
+      },
+      {
+        "title": "Soil organic matter dynamics mediated by arbuscular mycorrhizal fungi – an updated conceptual framework",
+        "authors": "Songlin Wu, Wei Fu, Matthias C. Rillig, Baodong Chen, Yong‐Guan Zhu, Longbin Huang",
+        "journal": "New Phytologist 242(4), 1417-1425",
+        "year": 2023,
+        "doi": "10.1111/nph.19178"
+      },
+      {
+        "title": "Natural nodulation and nitrogen fixation of Acacia Auriculiformis grown in technosol eco-engineered from Fe ore tailings",
+        "authors": "Zhen Li, Songlin Wu, Yunjia Liu, Fang You, Merinda Hall, Longbin Huang",
+        "journal": "Plant and Soil 497(1-2), 25-41",
+        "year": 2023,
+        "doi": "10.1007/s11104-023-06342-7"
       },
       {
         "title": "Arbuscular Mycorrhizal Fungi Drive Organo-Mineral Association in Iron Ore Tailings: Unravelling Microstructure at the Submicron Scale by Synchrotron-Based FTIR and STXM-NEXAFS",
@@ -646,71 +654,15 @@
         "authors": "LM Robertson, S Wu, F You, N Saha, G Southam, TS Chan, L Huang",
         "journal": "Available at SSRN 5778145, 0",
         "year": null
-      },
-      {
-        "title": "Arbuscular mycorrhizal fungi regulate plant mineral nutrient uptake and partitioning in iron ore tailings undergoing eco-engineered pedogenesis",
-        "authors": "Zhen LI, Songlin WU, Yunjia LIU, Qing YI, Merinda HALL, Narottam SAHA, Junjian WANG, Yuanfang HUANG, Longbin HUANG",
-        "journal": "Pedosphere 34(2), 385-398",
-        "year": 2024,
-        "doi": "10.1016/j.pedsph.2023.04.004"
       }
     ],
     "wei-fu": [
       {
-        "title": "Mowing enhances the sensitivity of arbuscular mycorrhizal mycelial carbon pools to nitrogen enrichment in grassland ecosystem",
-        "authors": "Xiaojing Zhang, Jingjing Yang, Kai Miao, Zizheng Li, Yushan Bo, Xiaoning Dong, Liangchao Jiang, Deliang Kong, Xuerong Di, Xue Han, Li Liu, Wei Fu, Haiyang Zhang, Xingguo Han",
-        "journal": "Journal of Ecology 114(9), e70429",
-        "year": 2026
-      },
-      {
-        "title": "Transition pattern and drivers of plant residue carbon and microbial necromass carbon in forest-steppe ecotone system",
-        "authors": "Siqi Gao, Bin Zhang, Wei Fu, Zhen Yang, Tianran Sun",
-        "journal": "Catena 275, 110606",
-        "year": 2026
-      },
-      {
-        "title": "Vegetation restoration drives stronger microbiome reorganization in deep soil than topsoil on the semi-arid Loess Plateau, China",
-        "authors": "Rongrong Zheng, Wei Fu, Guangyao Gao, Tong Jia, Yanzhang Huang, Ziqiang Du, Yong Liu",
-        "journal": "Catena 275, 110617",
-        "year": 2026
-      },
-      {
-        "title": "Nanoplastics shift arbuscular mycorrhizal fungal mediation of bacterial community assembly from diversity to compositional stability under arsenic stress",
-        "authors": "Song Liu, Xuemin Jing, Yan Wang, Maolin He, Xuan Chen, Xueli Wang, Jingwen Zhang, Qin Zeng, Xing Fan, Wei Fu, Baodong Chen, Xin Zhang, Xia Wang",
-        "journal": "Journal of Hazardous Materials 516, 143378",
-        "year": 2026
-      },
-      {
-        "title": "Constraining the effect of global change on antifungal resistance",
-        "authors": "Matthias C. Rillig, Guanghui Xu, Wei Fu, Changchao Li",
-        "journal": "Nature Reviews Earth & Environment 7(3), 145-147",
-        "year": 2026
-      },
-      {
-        "title": "Seedling mycorrhization increases maize yield without altering soil properties: A field study",
-        "authors": "Rongbin Yin, Zhipeng Hao, Youran Ma, Wei Fu, Hui Wu, Fei Xue, Mengyao Sun, Weiqi Wang, Xin Zhang, Baodong Chen",
-        "journal": "Applied Soil Ecology 218, 106701",
-        "year": 2026
-      },
-      {
-        "title": "Land-use history drives functional divergence of native arbuscular mycorrhizal fungal communities in promoting maize growth in saline soils",
-        "authors": "Tianyi Niu, Youran Ma, Xuemin Jing, Haiyan Feng, Wei Fu, Zhipeng Hao, Xin Zhang, Songlin Wu, Baodong Chen",
-        "journal": "Applied Soil Ecology 225, 107262",
-        "year": 2026
-      },
-      {
-        "title": "Multifunctional composite microbial inoculants in sustainable agriculture: Design, carriers and field application",
-        "authors": "Tianyi Niu, Hailang Wang, Wei Fu, Zhipeng Hao, Songlin Wu, Xin Zhang, Baodong Chen",
-        "journal": "Soil Ecology Letters 8(4), 260421",
+        "title": "Linking Protist-Bacteria Trophic Interactions to Organic Matter Chemodiversity: Insights from a Coal Mine Ecological Restoration Chronosequence",
+        "authors": "Zhaoyang Zeng, Songlin Wu, Hui Wu, Wei Fu, Yuqi Wu, Dong Cao, Yajun Hu, Yan Yu, Jintian Li, Paul Nevill, Viet-Cuong Han, Laiye Qu, Baodong Chen",
+        "journal": "Environmental Science & Technology 60(44), 31583-31597",
         "year": 2026,
-        "doi": "10.1007/s42832-026-0421-8"
-      },
-      {
-        "title": "Decade-Long Soil Cover Promotes Mineral Weathering and Organic Matter Accrual in Fe Ore Tailings But Deteriorates Topsoil",
-        "authors": "Hui Wu, Wei Fu, Zijie Yang, Chenglong Lu, Suixiaochen Chen, Yuqi Wu, Yunjia Liu, Meie Wang, Cheng-Wei Kao, Ting-Shan Chan, Baodong Chen, Songlin Wu",
-        "journal": "ACS Earth and Space Chemistry, acsearthspacechem.6c00034",
-        "year": 2026,
-        "doi": "10.1021/acsearthspacechem.6c00034"
+        "doi": "10.1021/acs.est.6c07966"
       },
       {
         "title": "Physicochemical and mineralogical constraints on the ecological rehabilitation of coal mine waste",
@@ -720,6 +672,13 @@
         "doi": "10.1007/s11104-025-08138-3"
       },
       {
+        "title": "Multifunctional composite microbial inoculants in sustainable agriculture: Design, carriers and field application",
+        "authors": "Tianyi Niu, Hailang Wang, Wei Fu, Zhipeng Hao, Songlin Wu, Xin Zhang, Baodong Chen",
+        "journal": "Soil Ecology Letters 8(4), 260421",
+        "year": 2026,
+        "doi": "10.1007/s42832-026-0421-8"
+      },
+      {
         "title": "Microbial Processing and Mineral Stabilization of Organic Matter in Iron Ore Tailings: A Four-Year Microcosm Study via Isotopic Labeling and Submicron-Scale Analysis",
         "authors": "Songlin Wu, Zhen Li, Fang You, Wei Fu, Qi Feng, Guanghui Yu, Cheng-Wei Kao, Ting-Shan Chan, Baodong Chen, Gordon Southam, Longbin Huang",
         "journal": "Environmental Science & Technology 60(5), 4099-4111",
@@ -727,11 +686,67 @@
         "doi": "10.1021/acs.est.5c08638"
       },
       {
+        "title": "Decade-Long Soil Cover Promotes Mineral Weathering and Organic Matter Accrual in Fe Ore Tailings But Deteriorates Topsoil",
+        "authors": "Hui Wu, Wei Fu, Zijie Yang, Chenglong Lu, Suixiaochen Chen, Yuqi Wu, Yunjia Liu, Meie Wang, Cheng-Wei Kao, Ting-Shan Chan, Baodong Chen, Songlin Wu",
+        "journal": "ACS Earth and Space Chemistry, acsearthspacechem.6c00034",
+        "year": 2026,
+        "doi": "10.1021/acsearthspacechem.6c00034"
+      },
+      {
         "title": "Beyond Plant Diversity: Plant Productivity Responses to Extreme Drought Are Linked to Arbuscular Mycorrhizal Fungal Diversity",
         "authors": "Wei Fu, Qiang Yu, Haiyang Zhang, Chong Xu, Xingguo Han, Baodong Chen",
         "journal": "Global Change Biology 32(1), e70697",
         "year": 2026,
         "doi": "10.1111/gcb.70697"
+      },
+      {
+        "title": "Pioneer plant facilitates microbial community assembly by improving physicochemical and mineralogical properties of iron ore tailings",
+        "authors": "Xinyu Wu, Hui Wu, Wei Fu, Qiong Wang, Yunjia Liu, Yuqi Wu, Suixiaochen Chen, Baodong Chen, Songlin Wu",
+        "journal": "Journal of Environmental Sciences 165, 744-755",
+        "year": 2026,
+        "doi": "10.1016/j.jes.2025.09.003"
+      },
+      {
+        "title": "Land-use history drives functional divergence of native arbuscular mycorrhizal fungal communities in promoting maize growth in saline soils",
+        "authors": "Tianyi Niu, Youran Ma, Xuemin Jing, Haiyan Feng, Wei Fu, Zhipeng Hao, Xin Zhang, Songlin Wu, Baodong Chen",
+        "journal": "Applied Soil Ecology 225, 107262",
+        "year": 2026
+      },
+      {
+        "title": "Seedling mycorrhization increases maize yield without altering soil properties: A field study",
+        "authors": "Rongbin Yin, Zhipeng Hao, Youran Ma, Wei Fu, Hui Wu, Fei Xue, Mengyao Sun, Weiqi Wang, Xin Zhang, Baodong Chen",
+        "journal": "Applied Soil Ecology 218, 106701",
+        "year": 2026
+      },
+      {
+        "title": "Constraining the effect of global change on antifungal resistance",
+        "authors": "Matthias C. Rillig, Guanghui Xu, Wei Fu, Changchao Li",
+        "journal": "Nature Reviews Earth & Environment 7(3), 145-147",
+        "year": 2026
+      },
+      {
+        "title": "Nanoplastics shift arbuscular mycorrhizal fungal mediation of bacterial community assembly from diversity to compositional stability under arsenic stress",
+        "authors": "Song Liu, Xuemin Jing, Yan Wang, Maolin He, Xuan Chen, Xueli Wang, Jingwen Zhang, Qin Zeng, Xing Fan, Wei Fu, Baodong Chen, Xin Zhang, Xia Wang",
+        "journal": "Journal of Hazardous Materials 516, 143378",
+        "year": 2026
+      },
+      {
+        "title": "Vegetation restoration drives stronger microbiome reorganization in deep soil than topsoil on the semi-arid Loess Plateau, China",
+        "authors": "Rongrong Zheng, Wei Fu, Guangyao Gao, Tong Jia, Yanzhang Huang, Ziqiang Du, Yong Liu",
+        "journal": "Catena 275, 110617",
+        "year": 2026
+      },
+      {
+        "title": "Transition pattern and drivers of plant residue carbon and microbial necromass carbon in forest-steppe ecotone system",
+        "authors": "Siqi Gao, Bin Zhang, Wei Fu, Zhen Yang, Tianran Sun",
+        "journal": "Catena 275, 110606",
+        "year": 2026
+      },
+      {
+        "title": "Mowing enhances the sensitivity of arbuscular mycorrhizal mycelial carbon pools to nitrogen enrichment in grassland ecosystem",
+        "authors": "Xiaojing Zhang, Jingjing Yang, Kai Miao, Zizheng Li, Yushan Bo, Xiaoning Dong, Liangchao Jiang, Deliang Kong, Xuerong Di, Xue Han, Li Liu, Wei Fu, Haiyang Zhang, Xingguo Han",
+        "journal": "Journal of Ecology 114(9), e70429",
+        "year": 2026
       },
       {
         "title": "Harnessing arbuscular mycorrhizal fungal communities for ecological restoration: a conceptual framework",
@@ -917,52 +932,6 @@
     ],
     "tong-liu": [
       {
-        "title": "河口盐度梯度下水铁矿界面光催化转化及有机碳保留-转化机制",
-        "authors": "孟令子, 刘通, 丁竑瑞, 鲁安怀",
-        "journal": "矿物学报 46",
-        "year": 2026,
-        "titleEn": "Interfacial photocatalytic transformation of ferrihydrite and mechanisms of organic carbon retention and transformation along an estuarine salinity gradient",
-        "journalEn": "Acta Mineralogica Sinica 46"
-      },
-      {
-        "title": "Breaking the Fe3+ regeneration bottleneck in aerated electro-Fenton systems through reductive pyrite activation",
-        "authors": "Jie Yu, Linxuan Sheng, Hengtong Liu, Tong Liu, Chuanping Feng, Nan Chen, Weiwu Hu",
-        "journal": "Separation and Purification Technology 421, 140480",
-        "year": 2026
-      },
-      {
-        "title": "Iron-carbon micro-electrolysis enhances microbial sulfate reduction and sulfur recovery",
-        "authors": "Chaorui Zhao, Qiuzhi Guo, Yu Chen, Nan Chen, Tong Liu, Ziting Liu, Chuanping Feng",
-        "journal": "Journal of Environmental Management 397, 128343",
-        "year": 2026
-      },
-      {
-        "title": "Oxidised pyrogenic carbon sustains electron transfer capacity and organo mineral coupling in subsoils",
-        "authors": "Yang Wang, Tianran Sun, Zhen Yang, Lin Su, Tong Liu, Yingjie Yin, Juan Liu, Yuji Arai, Stephen Joseph, David R. G. Mitchell, Qimei Lin, Guitong Li, Xuekai Wang, Baoguo Li, Jianying Shang",
-        "journal": "Communications Earth & Environment 7, 941",
-        "year": 2026
-      },
-      {
-        "title": "Convergent Biogenic Magnetite Formation from Diverse Iron (Oxyhydr)oxide Precursors Drives Cr(VI) Reduction via an Environmental Battery Mechanism",
-        "authors": "Nan Chen, Yuan Yuan, Yongheng Zhan, Wengeng Cao, Ning An, Qi Xiao, Chuanping Feng, Tong Liu, Songlin Wu, Huaming Guo",
-        "journal": "Environmental Science & Technology",
-        "year": 2026
-      },
-      {
-        "title": "Charge allocation and mass transfer efficiency during hydrogen evolution reaction in high salinity neutral electrolyte",
-        "authors": "Teng Chen, Ning An, Deepak Gupta, Nan Chen, Miao Li, Tong Liu, Boaiqi Zhang, Weiwu Hu, Chuanping Feng",
-        "journal": "Water Research 298, 125849",
-        "year": 2026
-      },
-      {
-        "title": "煤源有机质生物可利用性机制、影响因素与应用前景",
-        "authors": "刘通, 孟令子, 葛潇, 刘菲菲, 丁竑瑞, 鲁安怀",
-        "journal": "地学前缘 33(5), 471-486",
-        "year": 2026,
-        "titleEn": "Mechanisms, influencing factors and application prospects of the bioavailability of coal-derived organic matter",
-        "journalEn": "Earth Science Frontiers 33(5), 471-486"
-      },
-      {
         "title": "To protect landscapes, why can't suitable mine wastes be converted into constructed technosols?",
         "authors": "Songlin Wu, Tong Liu, Tim T. Werner, Feng Zhu, Haidong Li, Baodong Chen, Shengguo Xue",
         "journal": "Journal of Environmental Sciences, 105867",
@@ -977,24 +946,17 @@
         "doi": "10.1016/j.jhazmat.2026.144077"
       },
       {
-        "title": "Vegetation succession is linked to carbon-nitrogen decoupling in organic matter fractions in copper mine tailings subject to decade-long ecological rehabilitation",
-        "authors": "Bing Zhou, Na Li, Jia Wang, Guoquan Huang, Qiong Wang, Fang Wang, Aifang Du, Tong Liu, Songlin Wu",
-        "journal": "Journal of Environmental Sciences, 105835",
-        "year": 2026,
-        "doi": "10.1016/j.jes.2026.105835"
-      },
-      {
         "title": "In operando electrochemical stimulation of pyrite autotrophic denitrification",
         "authors": "Tong Liu, Yutian Hu, Qiuzhi Guo, Hongrui Ding, Nan Chen, Songlin Wu, Chuanping Feng",
         "journal": "Nitrogen Cycling",
         "year": 2026
       },
       {
-        "title": "Cycling of Fe(II)/Fe(III) in the euphotic zone mediated by mineral photocatalysis",
-        "authors": "Tong Liu, Hongrui Ding, Anhuai Lu, Lingzi Meng, Xiao Ge, Ying Liu, Fangchao Zhu, Shuo Yu, Qunjian Yin, Yan Li, Changqiu Wang, Juan Liu, Song Jin",
-        "journal": "Nature Communications 17(1), 7047",
+        "title": "Vegetation succession is linked to carbon-nitrogen decoupling in organic matter fractions in copper mine tailings subject to decade-long ecological rehabilitation",
+        "authors": "Bing Zhou, Na Li, Jia Wang, Guoquan Huang, Qiong Wang, Fang Wang, Aifang Du, Tong Liu, Songlin Wu",
+        "journal": "Journal of Environmental Sciences, 105835",
         "year": 2026,
-        "doi": "10.1038/s41467-026-73469-3"
+        "doi": "10.1016/j.jes.2026.105835"
       },
       {
         "title": "Carbon availability dictates the stability of nitrate-vanadium co-remediation in stratified biofilters",
@@ -1009,6 +971,59 @@
         "journal": "Water Science and Engineering 19(2), 269-279",
         "year": 2026,
         "doi": "10.1016/j.wse.2026.02.005"
+      },
+      {
+        "title": "Cycling of Fe(II)/Fe(III) in the euphotic zone mediated by mineral photocatalysis",
+        "authors": "Tong Liu, Hongrui Ding, Anhuai Lu, Lingzi Meng, Xiao Ge, Ying Liu, Fangchao Zhu, Shuo Yu, Qunjian Yin, Yan Li, Changqiu Wang, Juan Liu, Song Jin",
+        "journal": "Nature Communications 17(1), 7047",
+        "year": 2026,
+        "doi": "10.1038/s41467-026-73469-3"
+      },
+      {
+        "title": "煤源有机质生物可利用性机制、影响因素与应用前景",
+        "authors": "刘通, 孟令子, 葛潇, 刘菲菲, 丁竑瑞, 鲁安怀",
+        "journal": "地学前缘 33(5), 471-486",
+        "year": 2026,
+        "titleEn": "Mechanisms, influencing factors and application prospects of the bioavailability of coal-derived organic matter",
+        "journalEn": "Earth Science Frontiers 33(5), 471-486"
+      },
+      {
+        "title": "Charge allocation and mass transfer efficiency during hydrogen evolution reaction in high salinity neutral electrolyte",
+        "authors": "Teng Chen, Ning An, Deepak Gupta, Nan Chen, Miao Li, Tong Liu, Boaiqi Zhang, Weiwu Hu, Chuanping Feng",
+        "journal": "Water Research 298, 125849",
+        "year": 2026
+      },
+      {
+        "title": "Convergent Biogenic Magnetite Formation from Diverse Iron (Oxyhydr)oxide Precursors Drives Cr(VI) Reduction via an Environmental Battery Mechanism",
+        "authors": "Nan Chen, Yuan Yuan, Yongheng Zhan, Wengeng Cao, Ning An, Qi Xiao, Chuanping Feng, Tong Liu, Songlin Wu, Huaming Guo",
+        "journal": "Environmental Science & Technology",
+        "year": 2026
+      },
+      {
+        "title": "Oxidised pyrogenic carbon sustains electron transfer capacity and organo mineral coupling in subsoils",
+        "authors": "Yang Wang, Tianran Sun, Zhen Yang, Lin Su, Tong Liu, Yingjie Yin, Juan Liu, Yuji Arai, Stephen Joseph, David R. G. Mitchell, Qimei Lin, Guitong Li, Xuekai Wang, Baoguo Li, Jianying Shang",
+        "journal": "Communications Earth & Environment 7, 941",
+        "year": 2026
+      },
+      {
+        "title": "Iron-carbon micro-electrolysis enhances microbial sulfate reduction and sulfur recovery",
+        "authors": "Chaorui Zhao, Qiuzhi Guo, Yu Chen, Nan Chen, Tong Liu, Ziting Liu, Chuanping Feng",
+        "journal": "Journal of Environmental Management 397, 128343",
+        "year": 2026
+      },
+      {
+        "title": "Breaking the Fe3+ regeneration bottleneck in aerated electro-Fenton systems through reductive pyrite activation",
+        "authors": "Jie Yu, Linxuan Sheng, Hengtong Liu, Tong Liu, Chuanping Feng, Nan Chen, Weiwu Hu",
+        "journal": "Separation and Purification Technology 421, 140480",
+        "year": 2026
+      },
+      {
+        "title": "河口盐度梯度下水铁矿界面光催化转化及有机碳保留-转化机制",
+        "authors": "孟令子, 刘通, 丁竑瑞, 鲁安怀",
+        "journal": "矿物学报 46",
+        "year": 2026,
+        "titleEn": "Interfacial photocatalytic transformation of ferrihydrite and mechanisms of organic carbon retention and transformation along an estuarine salinity gradient",
+        "journalEn": "Acta Mineralogica Sinica 46"
       },
       {
         "title": "Adsorption-induced lattice weakening: understanding the mechanism of cysteine-accelerated pyrite oxidation",
@@ -1209,11 +1224,152 @@
     ],
     "postdoc-chenglong-lu": [
       {
+        "title": "Decade-Long Soil Cover Promotes Mineral Weathering and Organic Matter Accrual in Fe Ore Tailings But Deteriorates Topsoil",
+        "authors": "Hui Wu, Wei Fu, Zijie Yang, Chenglong Lu, Suixiaochen Chen, Yuqi Wu, Yunjia Liu, Meie Wang, Cheng-Wei Kao, Ting-Shan Chan, Baodong Chen, Songlin Wu",
+        "journal": "ACS Earth and Space Chemistry, acsearthspacechem.6c00034",
+        "year": 2026,
+        "doi": "10.1021/acsearthspacechem.6c00034"
+      },
+      {
         "title": "Mineral phase transformation drives molecular fractionation of dissolved organic matter during organic acid-driven weathering of bauxite residue",
         "authors": "Chenglong Lu, Songlin Wu, Fang You, Dingyi Yu, Jitraporn Vongsvivut, Annaleise Klein, Lars Thomsen, David Parry, Ting-Shan Chan, Longbin Huang",
         "journal": "Chemical Geology 719, 123527",
         "year": 2026,
         "doi": "10.1016/j.chemgeo.2026.123527"
+      }
+    ],
+    "postdoc-hui-wu": [
+      {
+        "title": "Linking Protist-Bacteria Trophic Interactions to Organic Matter Chemodiversity: Insights from a Coal Mine Ecological Restoration Chronosequence",
+        "authors": "Zhaoyang Zeng, Songlin Wu, Hui Wu, Wei Fu, Yuqi Wu, Dong Cao, Yajun Hu, Yan Yu, Jintian Li, Paul Nevill, Viet-Cuong Han, Laiye Qu, Baodong Chen",
+        "journal": "Environmental Science & Technology 60(44), 31583-31597",
+        "year": 2026,
+        "doi": "10.1021/acs.est.6c07966"
+      },
+      {
+        "title": "Physicochemical and mineralogical constraints on the ecological rehabilitation of coal mine waste",
+        "authors": "Hui Wu, Songlin Wu, Chenxing Wang, Yige Zhang, Suixiaochen Chen, Wei Fu, Ting-Shan Chan, Duminda Vidana Gamage, Baodong Chen",
+        "journal": "Plant and Soil 519(1), 595-613",
+        "year": 2026,
+        "doi": "10.1007/s11104-025-08138-3"
+      },
+      {
+        "title": "Decade-Long Soil Cover Promotes Mineral Weathering and Organic Matter Accrual in Fe Ore Tailings But Deteriorates Topsoil",
+        "authors": "Hui Wu, Wei Fu, Zijie Yang, Chenglong Lu, Suixiaochen Chen, Yuqi Wu, Yunjia Liu, Meie Wang, Cheng-Wei Kao, Ting-Shan Chan, Baodong Chen, Songlin Wu",
+        "journal": "ACS Earth and Space Chemistry, acsearthspacechem.6c00034",
+        "year": 2026,
+        "doi": "10.1021/acsearthspacechem.6c00034"
+      },
+      {
+        "title": "Pioneer plant facilitates microbial community assembly by improving physicochemical and mineralogical properties of iron ore tailings",
+        "authors": "Xinyu Wu, Hui Wu, Wei Fu, Qiong Wang, Yunjia Liu, Yuqi Wu, Suixiaochen Chen, Baodong Chen, Songlin Wu",
+        "journal": "Journal of Environmental Sciences 165, 744-755",
+        "year": 2026,
+        "doi": "10.1016/j.jes.2025.09.003"
+      },
+      {
+        "title": "Seedling mycorrhization increases maize yield without altering soil properties: A field study",
+        "authors": "Rongbin Yin, Zhipeng Hao, Youran Ma, Wei Fu, Hui Wu, Fei Xue, Mengyao Sun, Weiqi Wang, Xin Zhang, Baodong Chen",
+        "journal": "Applied Soil Ecology 218, 106701",
+        "year": 2026
+      }
+    ],
+    "phd-wu-yuqi": [
+      {
+        "title": "Linking Protist-Bacteria Trophic Interactions to Organic Matter Chemodiversity: Insights from a Coal Mine Ecological Restoration Chronosequence",
+        "authors": "Zhaoyang Zeng, Songlin Wu, Hui Wu, Wei Fu, Yuqi Wu, Dong Cao, Yajun Hu, Yan Yu, Jintian Li, Paul Nevill, Viet-Cuong Han, Laiye Qu, Baodong Chen",
+        "journal": "Environmental Science & Technology 60(44), 31583-31597",
+        "year": 2026,
+        "doi": "10.1021/acs.est.6c07966"
+      },
+      {
+        "title": "Decade-Long Soil Cover Promotes Mineral Weathering and Organic Matter Accrual in Fe Ore Tailings But Deteriorates Topsoil",
+        "authors": "Hui Wu, Wei Fu, Zijie Yang, Chenglong Lu, Suixiaochen Chen, Yuqi Wu, Yunjia Liu, Meie Wang, Cheng-Wei Kao, Ting-Shan Chan, Baodong Chen, Songlin Wu",
+        "journal": "ACS Earth and Space Chemistry, acsearthspacechem.6c00034",
+        "year": 2026,
+        "doi": "10.1021/acsearthspacechem.6c00034"
+      },
+      {
+        "title": "Pioneer plant facilitates microbial community assembly by improving physicochemical and mineralogical properties of iron ore tailings",
+        "authors": "Xinyu Wu, Hui Wu, Wei Fu, Qiong Wang, Yunjia Liu, Yuqi Wu, Suixiaochen Chen, Baodong Chen, Songlin Wu",
+        "journal": "Journal of Environmental Sciences 165, 744-755",
+        "year": 2026,
+        "doi": "10.1016/j.jes.2025.09.003"
+      }
+    ],
+    "postdoc-na-li": [
+      {
+        "title": "Vegetation succession is linked to carbon-nitrogen decoupling in organic matter fractions in copper mine tailings subject to decade-long ecological rehabilitation",
+        "authors": "Bing Zhou, Na Li, Jia Wang, Guoquan Huang, Qiong Wang, Fang Wang, Aifang Du, Tong Liu, Songlin Wu",
+        "journal": "Journal of Environmental Sciences, 105835",
+        "year": 2026,
+        "doi": "10.1016/j.jes.2026.105835"
+      }
+    ],
+    "postdoc-minghan-wang": [
+      {
+        "title": "Waste-rock mineralogy directs biochar-mediated heavy metal stabilization through geochemical and microbial pathways in contaminated soil",
+        "authors": "Guohuan Xiong, Minghan Wang, Haoyu Yue, Wenli Wang, Xiao Tan, Mirezhatijiang Kayoumu, Xuedan Cui, Yanqing Liu, Guilan Duan, Baodong Chen, Weiwei Liu, Songlin Wu",
+        "journal": "Chemical Engineering Journal 547, 180984",
+        "year": 2026,
+        "doi": "10.1016/j.cej.2026.180984"
+      }
+    ],
+    "phd-chen-suixiaochen": [
+      {
+        "title": "Physicochemical and mineralogical constraints on the ecological rehabilitation of coal mine waste",
+        "authors": "Hui Wu, Songlin Wu, Chenxing Wang, Yige Zhang, Suixiaochen Chen, Wei Fu, Ting-Shan Chan, Duminda Vidana Gamage, Baodong Chen",
+        "journal": "Plant and Soil 519(1), 595-613",
+        "year": 2026,
+        "doi": "10.1007/s11104-025-08138-3"
+      },
+      {
+        "title": "Decade-Long Soil Cover Promotes Mineral Weathering and Organic Matter Accrual in Fe Ore Tailings But Deteriorates Topsoil",
+        "authors": "Hui Wu, Wei Fu, Zijie Yang, Chenglong Lu, Suixiaochen Chen, Yuqi Wu, Yunjia Liu, Meie Wang, Cheng-Wei Kao, Ting-Shan Chan, Baodong Chen, Songlin Wu",
+        "journal": "ACS Earth and Space Chemistry, acsearthspacechem.6c00034",
+        "year": 2026,
+        "doi": "10.1021/acsearthspacechem.6c00034"
+      },
+      {
+        "title": "Pioneer plant facilitates microbial community assembly by improving physicochemical and mineralogical properties of iron ore tailings",
+        "authors": "Xinyu Wu, Hui Wu, Wei Fu, Qiong Wang, Yunjia Liu, Yuqi Wu, Suixiaochen Chen, Baodong Chen, Songlin Wu",
+        "journal": "Journal of Environmental Sciences 165, 744-755",
+        "year": 2026,
+        "doi": "10.1016/j.jes.2025.09.003"
+      }
+    ],
+    "phd-feng-qi": [
+      {
+        "title": "Microbial Processing and Mineral Stabilization of Organic Matter in Iron Ore Tailings: A Four-Year Microcosm Study via Isotopic Labeling and Submicron-Scale Analysis",
+        "authors": "Songlin Wu, Zhen Li, Fang You, Wei Fu, Qi Feng, Guanghui Yu, Cheng-Wei Kao, Ting-Shan Chan, Baodong Chen, Gordon Southam, Longbin Huang",
+        "journal": "Environmental Science & Technology 60(5), 4099-4111",
+        "year": 2026,
+        "doi": "10.1021/acs.est.5c08638"
+      }
+    ],
+    "master-yang-zijie": [
+      {
+        "title": "Decade-Long Soil Cover Promotes Mineral Weathering and Organic Matter Accrual in Fe Ore Tailings But Deteriorates Topsoil",
+        "authors": "Hui Wu, Wei Fu, Zijie Yang, Chenglong Lu, Suixiaochen Chen, Yuqi Wu, Yunjia Liu, Meie Wang, Cheng-Wei Kao, Ting-Shan Chan, Baodong Chen, Songlin Wu",
+        "journal": "ACS Earth and Space Chemistry, acsearthspacechem.6c00034",
+        "year": 2026,
+        "doi": "10.1021/acsearthspacechem.6c00034"
+      }
+    ],
+    "master-sheng-linxuan": [
+      {
+        "title": "Breaking the Fe3+ regeneration bottleneck in aerated electro-Fenton systems through reductive pyrite activation",
+        "authors": "Jie Yu, Linxuan Sheng, Hengtong Liu, Tong Liu, Chuanping Feng, Nan Chen, Weiwu Hu",
+        "journal": "Separation and Purification Technology 421, 140480",
+        "year": 2026
+      }
+    ],
+    "phd-yang-shuang": [
+      {
+        "title": "Low-molecular-weight organic acids constraints on the divergent weathering and lead mobilization of sulfidic minerals",
+        "authors": "Tingrui Zhang, Shuang Yang, Jiaojiao Lu, Yiwen Cao, Yuanfang Huang, Songlin Wu, Yunjia Liu",
+        "journal": "Environmental Pollution 399, 128151",
+        "year": 2026
       }
     ]
   },
@@ -1225,6 +1381,7 @@
       "year": 2026,
       "doi": "10.1016/j.jes.2026.105867",
       "owners": [
+        "songlin-wu",
         "tong-liu"
       ]
     },
@@ -1245,7 +1402,10 @@
       "year": 2026,
       "doi": "10.1021/acs.est.6c07966",
       "owners": [
-        "songlin-wu"
+        "songlin-wu",
+        "wei-fu",
+        "postdoc-hui-wu",
+        "phd-wu-yuqi"
       ]
     },
     {
@@ -1254,8 +1414,8 @@
       "journal": "Nitrogen Cycling",
       "year": 2026,
       "owners": [
-        "tong-liu",
-        "songlin-wu"
+        "songlin-wu",
+        "tong-liu"
       ]
     },
     {
@@ -1264,8 +1424,9 @@
       "journal": "Journal of Environmental Sciences, 105835",
       "year": 2026,
       "owners": [
+        "songlin-wu",
         "tong-liu",
-        "songlin-wu"
+        "postdoc-na-li"
       ],
       "doi": "10.1016/j.jes.2026.105835"
     },
@@ -1275,7 +1436,8 @@
       "journal": "Chemical Engineering Journal 547, 180984",
       "year": 2026,
       "owners": [
-        "songlin-wu"
+        "songlin-wu",
+        "postdoc-minghan-wang"
       ],
       "doi": "10.1016/j.cej.2026.180984"
     },
@@ -1309,7 +1471,9 @@
       "year": 2026,
       "owners": [
         "songlin-wu",
-        "wei-fu"
+        "wei-fu",
+        "postdoc-hui-wu",
+        "phd-chen-suixiaochen"
       ],
       "doi": "10.1007/s11104-025-08138-3"
     },
@@ -1331,7 +1495,8 @@
       "year": 2026,
       "owners": [
         "songlin-wu",
-        "wei-fu"
+        "wei-fu",
+        "phd-feng-qi"
       ],
       "doi": "10.1021/acs.est.5c08638"
     },
@@ -1342,7 +1507,12 @@
       "year": 2026,
       "owners": [
         "songlin-wu",
-        "wei-fu"
+        "wei-fu",
+        "postdoc-chenglong-lu",
+        "postdoc-hui-wu",
+        "phd-wu-yuqi",
+        "phd-chen-suixiaochen",
+        "master-yang-zijie"
       ],
       "doi": "10.1021/acsearthspacechem.6c00034"
     },
@@ -1392,8 +1562,8 @@
       "journal": "Chemical Geology 719, 123527",
       "year": 2026,
       "owners": [
-        "postdoc-chenglong-lu",
-        "songlin-wu"
+        "songlin-wu",
+        "postdoc-chenglong-lu"
       ],
       "doi": "10.1016/j.chemgeo.2026.123527"
     },
@@ -1437,7 +1607,11 @@
       "journal": "Journal of Environmental Sciences 165, 744-755",
       "year": 2026,
       "owners": [
-        "songlin-wu"
+        "songlin-wu",
+        "wei-fu",
+        "postdoc-hui-wu",
+        "phd-wu-yuqi",
+        "phd-chen-suixiaochen"
       ],
       "doi": "10.1016/j.jes.2025.09.003"
     },
@@ -1457,7 +1631,8 @@
       "journal": "Applied Soil Ecology 218, 106701",
       "year": 2026,
       "owners": [
-        "wei-fu"
+        "wei-fu",
+        "postdoc-hui-wu"
       ]
     },
     {
@@ -1568,7 +1743,8 @@
       "journal": "Separation and Purification Technology 421, 140480",
       "year": 2026,
       "owners": [
-        "tong-liu"
+        "tong-liu",
+        "master-sheng-linxuan"
       ]
     },
     {
@@ -1577,7 +1753,8 @@
       "journal": "Environmental Pollution 399, 128151",
       "year": 2026,
       "owners": [
-        "songlin-wu"
+        "songlin-wu",
+        "phd-yang-shuang"
       ]
     },
     {
