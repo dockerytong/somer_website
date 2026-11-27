@@ -2,6 +2,13 @@
   "byPerson": {
     "songlin-wu": [
       {
+        "title": "Biological Soil Crusts Drive Microbial Community Assembly, Mineral Weathering, and Soil Organic Matter Stabilization in Iron Ore Tailings",
+        "authors": "Zijie Yang, Hui Wu, Chongfeng Bu, Jin Fan, Ting-Shan Chan, Baodong Chen, Kurt O. Konhauser, Songlin Wu",
+        "journal": "Environmental Science & Technology, 2026",
+        "year": 2026,
+        "doi": "10.1021/acs.est.6c12275"
+      },
+      {
         "title": "To protect landscapes, why can't suitable mine wastes be converted into constructed technosols?",
         "authors": "Songlin Wu, Tong Liu, Tim T. Werner, Feng Zhu, Haidong Li, Baodong Chen, Shengguo Xue",
         "journal": "Journal of Environmental Sciences, 105867",
@@ -1240,6 +1247,13 @@
     ],
     "postdoc-hui-wu": [
       {
+        "title": "Biological Soil Crusts Drive Microbial Community Assembly, Mineral Weathering, and Soil Organic Matter Stabilization in Iron Ore Tailings",
+        "authors": "Zijie Yang, Hui Wu, Chongfeng Bu, Jin Fan, Ting-Shan Chan, Baodong Chen, Kurt O. Konhauser, Songlin Wu",
+        "journal": "Environmental Science & Technology, 2026",
+        "year": 2026,
+        "doi": "10.1021/acs.est.6c12275"
+      },
+      {
         "title": "Linking Protist-Bacteria Trophic Interactions to Organic Matter Chemodiversity: Insights from a Coal Mine Ecological Restoration Chronosequence",
         "authors": "Zhaoyang Zeng, Songlin Wu, Hui Wu, Wei Fu, Yuqi Wu, Dong Cao, Yajun Hu, Yan Yu, Jintian Li, Paul Nevill, Viet-Cuong Han, Laiye Qu, Baodong Chen",
         "journal": "Environmental Science & Technology 60(44), 31583-31597",
@@ -1349,6 +1363,13 @@
     ],
     "master-yang-zijie": [
       {
+        "title": "Biological Soil Crusts Drive Microbial Community Assembly, Mineral Weathering, and Soil Organic Matter Stabilization in Iron Ore Tailings",
+        "authors": "Zijie Yang, Hui Wu, Chongfeng Bu, Jin Fan, Ting-Shan Chan, Baodong Chen, Kurt O. Konhauser, Songlin Wu",
+        "journal": "Environmental Science & Technology, 2026",
+        "year": 2026,
+        "doi": "10.1021/acs.est.6c12275"
+      },
+      {
         "title": "Decade-Long Soil Cover Promotes Mineral Weathering and Organic Matter Accrual in Fe Ore Tailings But Deteriorates Topsoil",
         "authors": "Hui Wu, Wei Fu, Zijie Yang, Chenglong Lu, Suixiaochen Chen, Yuqi Wu, Yunjia Liu, Meie Wang, Cheng-Wei Kao, Ting-Shan Chan, Baodong Chen, Songlin Wu",
         "journal": "ACS Earth and Space Chemistry, acsearthspacechem.6c00034",
@@ -1374,6 +1395,18 @@
     ]
   },
   "combined": [
+    {
+      "title": "Biological Soil Crusts Drive Microbial Community Assembly, Mineral Weathering, and Soil Organic Matter Stabilization in Iron Ore Tailings",
+      "authors": "Zijie Yang, Hui Wu, Chongfeng Bu, Jin Fan, Ting-Shan Chan, Baodong Chen, Kurt O. Konhauser, Songlin Wu",
+      "journal": "Environmental Science & Technology, 2026",
+      "year": 2026,
+      "doi": "10.1021/acs.est.6c12275",
+      "owners": [
+        "songlin-wu",
+        "postdoc-hui-wu",
+        "master-yang-zijie"
+      ]
+    },
     {
       "title": "To protect landscapes, why can't suitable mine wastes be converted into constructed technosols?",
       "authors": "Songlin Wu, Tong Liu, Tim T. Werner, Feng Zhu, Haidong Li, Baodong Chen, Shengguo Xue",

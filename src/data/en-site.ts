@@ -13,6 +13,21 @@ type EnNewsItem = {
 
 export const enNews: EnNewsItem[] = [
   {
+    slug: 'yang-zijie-est-bsc-tailings',
+    category: 'publication',
+    title: '杨子杰 paper published in Environmental Science & Technology',
+    date: new Date('2026-11-27'),
+    summary:
+      '杨子杰 and coauthors show that biological soil crusts established on iron ore tailings reshape microbial communities and, through weathering of primary Fe-bearing phyllosilicates, promote mineral-associated organic matter formation. Songlin Wu is the corresponding author.',
+    authors: 'Zijie Yang, Hui Wu, Chongfeng Bu, Jin Fan, Ting-Shan Chan, Baodong Chen, Kurt O. Konhauser, Songlin Wu',
+    journal: 'Environmental Science & Technology, 2026',
+    details: [
+      'Eco-engineered soil formation on iron ore tailings requires two things at once: primary minerals must weather into reactive secondary phases, and exogenous organic matter must be retained. Biological soil crusts (BSCs) are treated as pioneer communities in early pedogenesis, but whether they can establish on tailings that are alkaline, saline and nutrient poor, and whether they actually drive mineral weathering and organic matter stabilization, had not been tested directly.',
+      'This study examined two moss crusts, Leucobryum glaucum (LG) and Timmiella diminuta (TD), in a 56-day microcosm experiment with uncolonized controls. Both crusts formed visible cover and shifted microbial community composition toward heterotrophic and nitrogen-cycling taxa. Under exogenous organic matter addition, colonization lowered tailings pH from >8.8 to <8.5 and electrical conductivity from >900 to <680 μS cm−1.',
+      'Crust colonization increased organic matter accumulation as particulate organic matter, and LG in particular enhanced mineral-associated organic matter (MAOM) formation. NanoSIMS resolved the mechanism: crust-driven weathering of primary Fe-bearing phyllosilicates produced secondary Fe/Al minerals that heterogeneously trapped organic matter at the submicron scale. The results link crust establishment, microbial community development, organic matter formation and mineral-mediated stabilization into one coupled chain during early tailings pedogenesis.',
+    ],
+  },
+  {
     slug: 'wu-songlin-jes-constructed-technosols',
     category: 'publication',
     title: 'Songlin Wu paper published in Journal of Environmental Sciences',
