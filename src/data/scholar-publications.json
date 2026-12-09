@@ -2,6 +2,12 @@
   "byPerson": {
     "songlin-wu": [
       {
+        "title": "Mycorrhizal fungi mediated iron mineral-organic matter association and heavy metal partitioning in contaminated soil",
+        "authors": "Minghan Wang, Wenli Wang, Shuang Yang, Tong Liu, Ting-Shan Chan, Cheng-Wei Kao, Te Ji, Zhipeng Hao, Xin Zhang, Guilan Duan, Ming Zhang, Baogang Zhang, Baodong Chen, Songlin Wu",
+        "journal": "Journal of Hazardous Materials, 2026",
+        "year": 2026
+      },
+      {
         "title": "Biological Soil Crusts Drive Microbial Community Assembly, Mineral Weathering, and Soil Organic Matter Stabilization in Iron Ore Tailings",
         "authors": "Zijie Yang, Hui Wu, Chongfeng Bu, Jin Fan, Ting-Shan Chan, Baodong Chen, Kurt O. Konhauser, Songlin Wu",
         "journal": "Environmental Science & Technology, 2026",
@@ -939,6 +945,12 @@
     ],
     "tong-liu": [
       {
+        "title": "Mycorrhizal fungi mediated iron mineral-organic matter association and heavy metal partitioning in contaminated soil",
+        "authors": "Minghan Wang, Wenli Wang, Shuang Yang, Tong Liu, Ting-Shan Chan, Cheng-Wei Kao, Te Ji, Zhipeng Hao, Xin Zhang, Guilan Duan, Ming Zhang, Baogang Zhang, Baodong Chen, Songlin Wu",
+        "journal": "Journal of Hazardous Materials, 2026",
+        "year": 2026
+      },
+      {
         "title": "To protect landscapes, why can't suitable mine wastes be converted into constructed technosols?",
         "authors": "Songlin Wu, Tong Liu, Tim T. Werner, Feng Zhu, Haidong Li, Baodong Chen, Shengguo Xue",
         "journal": "Journal of Environmental Sciences, 105867",
@@ -1322,6 +1334,12 @@
     ],
     "postdoc-minghan-wang": [
       {
+        "title": "Mycorrhizal fungi mediated iron mineral-organic matter association and heavy metal partitioning in contaminated soil",
+        "authors": "Minghan Wang, Wenli Wang, Shuang Yang, Tong Liu, Ting-Shan Chan, Cheng-Wei Kao, Te Ji, Zhipeng Hao, Xin Zhang, Guilan Duan, Ming Zhang, Baogang Zhang, Baodong Chen, Songlin Wu",
+        "journal": "Journal of Hazardous Materials, 2026",
+        "year": 2026
+      },
+      {
         "title": "Waste-rock mineralogy directs biochar-mediated heavy metal stabilization through geochemical and microbial pathways in contaminated soil",
         "authors": "Guohuan Xiong, Minghan Wang, Haoyu Yue, Wenli Wang, Xiao Tan, Mirezhatijiang Kayoumu, Xuedan Cui, Yanqing Liu, Guilan Duan, Baodong Chen, Weiwei Liu, Songlin Wu",
         "journal": "Chemical Engineering Journal 547, 180984",
@@ -1387,6 +1405,12 @@
     ],
     "phd-yang-shuang": [
       {
+        "title": "Mycorrhizal fungi mediated iron mineral-organic matter association and heavy metal partitioning in contaminated soil",
+        "authors": "Minghan Wang, Wenli Wang, Shuang Yang, Tong Liu, Ting-Shan Chan, Cheng-Wei Kao, Te Ji, Zhipeng Hao, Xin Zhang, Guilan Duan, Ming Zhang, Baogang Zhang, Baodong Chen, Songlin Wu",
+        "journal": "Journal of Hazardous Materials, 2026",
+        "year": 2026
+      },
+      {
         "title": "Low-molecular-weight organic acids constraints on the divergent weathering and lead mobilization of sulfidic minerals",
         "authors": "Tingrui Zhang, Shuang Yang, Jiaojiao Lu, Yiwen Cao, Yuanfang Huang, Songlin Wu, Yunjia Liu",
         "journal": "Environmental Pollution 399, 128151",
@@ -1395,6 +1419,18 @@
     ]
   },
   "combined": [
+    {
+      "title": "Mycorrhizal fungi mediated iron mineral-organic matter association and heavy metal partitioning in contaminated soil",
+      "authors": "Minghan Wang, Wenli Wang, Shuang Yang, Tong Liu, Ting-Shan Chan, Cheng-Wei Kao, Te Ji, Zhipeng Hao, Xin Zhang, Guilan Duan, Ming Zhang, Baogang Zhang, Baodong Chen, Songlin Wu",
+      "journal": "Journal of Hazardous Materials, 2026",
+      "year": 2026,
+      "owners": [
+        "songlin-wu",
+        "tong-liu",
+        "postdoc-minghan-wang",
+        "phd-yang-shuang"
+      ]
+    },
     {
       "title": "Biological Soil Crusts Drive Microbial Community Assembly, Mineral Weathering, and Soil Organic Matter Stabilization in Iron Ore Tailings",
       "authors": "Zijie Yang, Hui Wu, Chongfeng Bu, Jin Fan, Ting-Shan Chan, Baodong Chen, Kurt O. Konhauser, Songlin Wu",

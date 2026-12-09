@@ -13,6 +13,21 @@ type EnNewsItem = {
 
 export const enNews: EnNewsItem[] = [
   {
+    slug: 'minghan-wang-jhm-amf-fe-om',
+    category: 'publication',
+    title: 'Minghan Wang paper accepted in Journal of Hazardous Materials',
+    date: new Date('2026-12-09'),
+    summary:
+      'Minghan Wang and coauthors show that biochar-assisted arbuscular mycorrhizal fungi inoculation promotes concurrent changes in heavy metal partitioning and organic matter retention alongside shifts in Fe mineral composition. Tong Liu and Songlin Wu are the corresponding authors.',
+    authors: 'Minghan Wang, Wenli Wang, Shuang Yang, Tong Liu, Ting-Shan Chan, Cheng-Wei Kao, Te Ji, Zhipeng Hao, Xin Zhang, Guilan Duan, Ming Zhang, Baogang Zhang, Baodong Chen, Songlin Wu',
+    journal: 'Journal of Hazardous Materials, 2026 (Accepted)',
+    details: [
+      'Heavy metal contamination and soil organic matter (OM) depletion often co-occur, whereas remediation practices commonly emphasize metal immobilization over OM retention. In Cd/Pb/Zn-contaminated soil, woody peat-derived biochar facilitated arbuscular mycorrhizal fungi (AMF) colonization, generally reduced Cd and Zn concentrations in plant tissues, and promoted concurrent changes in heavy metal partitioning and OM retention accompanied by shifts in Fe mineral composition.',
+      'AMF responses varied among inocula, with the combined biochar and Rhizophagus irregularis AH01 treatment showing a greater fitted contribution of the ferrihydrite-like Fe component and higher aggregate-derived mineral-associated organic carbon (MAOM-C) content. In this treatment, AAO-extractable Cd and Zn concentrations decreased by 15.2% and 19.7% relative to the control, respectively.',
+      'Within selected microaggregate and Mi-MAOM samples, SR-FTIR showed that carboxyl/carbonyl- and aromatic-related spectral bands were spatially associated with mineral-rich domains, while TEM-EDS revealed Fe-rich regions overlapping with metal-related signals, and Zn K-edge XANES indicated treatment-dependent shifts in Zn local coordination environments. Together, these findings implicate Fe-rich mineral–organic matter interfaces in linking OM retention with heavy metal partitioning under biochar-assisted mycorrhizal inoculation.',
+    ],
+  },
+  {
     slug: 'yang-zijie-est-bsc-tailings',
     category: 'publication',
     title: '杨子杰 paper published in Environmental Science & Technology',
